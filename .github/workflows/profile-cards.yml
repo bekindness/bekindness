@@ -10,9 +10,11 @@ on:
       - '!profile/cards/**'
       - 'package.json'
       - 'package-lock.json'
-   concurrency:
-        group: profile-cards-${{ github.ref }}
-        cancel-in-progress: false
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
