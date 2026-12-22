@@ -2,14 +2,14 @@ name: Profile cards
 
 on:
   schedule:
-	- cron: '17 3 * * *'
+    - cron: '17 3 * * *'
   workflow_dispatch:
   push:
-	paths:
-	  - 'profile/**'
-	  - '!profile/cards/**'
-	  - 'package.json'
-	  - 'package-lock.json'
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - 'package.json'
+      - 'package-lock.json'
 
 permissions:
   contents: write
