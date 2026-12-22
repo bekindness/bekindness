@@ -1,0 +1,31 @@
+{
+  "username": "bekindness",
+  "name": "CUONG",
+  "role": "Software Engineering student passionate about building practical applications and exploring full-stack development.",
+  "location": "Ho Chi Minh City, Vietnam",
+  "building": "Personal GitHub portfolio and exploring modern web development.",
+  "learning": "Node.js, JavaScript, frontend development, and software engineering practices.",
+  "shipped": "Java applications, C# desktop applications, and an IoT-based smart monitoring system.",
+  "started": "2024",
+  "photo": "https://github.com/bekindness.png",
+  "stack": [
+    "Java", "C#", "JavaScript", "HTML5", "CSS3", "SQL Server", "Node.js", "Git",
+    "GitHub", "React", "WPF", "Arduino", "Blynk", "Apache NetBeans", "Visual Studio", "VS Code"
+  ],
+  "projects": [
+    { "name": "Bank Transaction History System", "language": "Java", "description": "A practical transaction history application.", "tags": ["Java", "Data Structures", "Swing"] },
+    { "name": "LoRa-Based Smart Weather Monitoring", "language": "C++", "description": "IoT weather monitoring with LoRa connectivity.", "tags": ["IoT", "LoRa", "Arduino"] },
+    { "name": "Horse Transportation Management System", "language": "C#", "description": "Desktop management software for horse transportation.", "tags": ["C#", "WPF", "Database"] },
+    { "name": "Traditional Feast Order Management", "language": "Java", "description": "Order management for traditional feast events.", "tags": ["Java", "MVC", "SQL Server"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/qoc_cyyn/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/bekindness", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/bekindness/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:bekindness@users.noreply.github.com", "icon": "mail" }
+  ],
+  "palette": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
